@@ -6,4 +6,4 @@ Will have links and description on my understanding of various design patterns.
 
 1) Strategry Design Pattern
   * Refer the code base for the example.
-  * code design : 
+  * code design : ![](https://drive.google.com/drive/u/1/folders/0B0dl-dhxaBfuYXJKYk1mSFdGbVE)
